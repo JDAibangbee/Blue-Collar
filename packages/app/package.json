@@ -1,12 +1,12 @@
 {
   "name": "@bluecollar/app",
   "version": "1.0.0",
-  "description": "BlueCollar Web App — Find Skilled Workers Near You",
+  "description": "BlueCollar Web App \u2014 Find Skilled Workers Near You",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
     "test:a11y": "vitest run src/__tests__/accessibility",
@@ -17,7 +17,7 @@
     "audit": "pnpm audit --audit-level=high",
     "audit:fix": "pnpm audit --fix",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "node init && storybook build"
   },
   "dependencies": {
     "@bluecollar/types": "workspace:*",

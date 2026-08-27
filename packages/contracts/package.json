@@ -4,7 +4,7 @@
   "description": "Stellar Soroban smart contracts for BlueCollar protocol",
   "private": true,
   "scripts": {
-    "build": "make build",
+    "build": "node init && make build",
     "test": "make test",
     "audit": "make audit",
     "security:scan": "make security-scan",

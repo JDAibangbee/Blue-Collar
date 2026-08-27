@@ -10,8 +10,8 @@
   "scripts": {
     "prepare": "husky",
     "commitlint": "commitlint --from HEAD~1",
-    "dev": "concurrently \"pnpm --filter @bluecollar/api dev\" \"pnpm --filter @bluecollar/app dev\"",
-    "build": "pnpm --filter @bluecollar/api build && pnpm --filter @bluecollar/app build",
+    "dev": "node init && concurrently \"pnpm --filter @bluecollar/api dev\" \"pnpm --filter @bluecollar/app dev\"",
+    "build": "node init && pnpm --filter @bluecollar/api build && pnpm --filter @bluecollar/app build",
     "test": "pnpm --filter @bluecollar/api test && pnpm --filter @bluecollar/app test",
     "type-check": "pnpm --filter @bluecollar/types type-check && pnpm --filter @bluecollar/api tsc --noEmit && pnpm --filter @bluecollar/app type-check",
     "lint": "pnpm --filter @bluecollar/api lint && pnpm --filter @bluecollar/app lint",

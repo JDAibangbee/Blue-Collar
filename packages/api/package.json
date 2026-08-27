@@ -5,9 +5,9 @@
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
-    "start": "node dist/index.js",
-    "dev": "tsx src/index.ts",
-    "build": "tsc -p tsconfig.build.json",
+    "start": "node init && node dist/index.js",
+    "dev": "node init && tsx src/index.ts",
+    "build": "node init && tsc -p tsconfig.build.json",
     "postinstall": "prisma generate",
     "test": "vitest",
     "test:coverage": "vitest run --coverage",
